@@ -641,7 +641,7 @@ Strongly typed, `strict`, no `any`. Errors are handled, not ignored.
 
 [!--lang:*-->
 
-### `cli.ts`
+### `appease-cli.ts`
 
 <!--lang:es-->
 Mapea los comandos (`audit`, `add-config-defaults`, `adapt-configs`, `fix-format`) a

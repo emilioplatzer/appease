@@ -313,7 +313,7 @@ empty file, and **idempotence** (running twice changes nothing).
 Strongly typed, `strict`, no `any`. Errors are handled, not ignored.
 
 
-### `cli.ts`
+### `appease-cli.ts`
 
 Maps the commands (`audit`, `add-config-defaults`, `adapt-configs`, `fix-format`) to
 TS calls and orchestrates the effects:

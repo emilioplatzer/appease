@@ -4,7 +4,7 @@ import { analyzeContent } from "../src/core/analyze.js";
 import { parseEditorconfig, resolveEditorconfig } from "../src/core/editorconfig.js";
 import { parseGitattributes, resolveGitEol } from "../src/core/gitattributes.js";
 import type { RawConfigs } from "../src/core/types.js";
-import { mergeVscodeSettingsJsonc, parseJsonc, runAppease } from "../src/index.js";
+import { mergeVscodeSettingsJsonc, parseJsonc, runAppease } from "../src/appease.js";
 import { mkdtemp, rm, readFile, writeFile, mkdir } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";

@@ -3,7 +3,7 @@ import { execFileSync } from "node:child_process";
 import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { runAppease } from "../src/index.js";
+import { runAppease } from "../src/appease.js";
 import { defaultEditorconfig, defaultGitattributes } from "../src/core/configs.js";
 import { listIndexEol, renormalizeIndexEol } from "../src/io/files.js";
 import type { Confirmation } from "commendatore";

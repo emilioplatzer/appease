@@ -4,7 +4,7 @@
 import { resolve } from "node:path";
 import { cli, command, createConfirmer, parseCommandLine, runMain, translator } from "commendatore";
 import { auditJson, auditText } from "./audit-report.js";
-import { AppeaseError, runAppease } from "./index.js";
+import { AppeaseError, runAppease } from "./appease.js";
 import type { RenormalizeSkipReason, RunOptions } from "./core/types.js";
 import { i18n } from "./messages.js";
 import type { MessageKey } from "./messages.js";

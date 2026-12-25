@@ -6,15 +6,15 @@
   "author": "Emilio Platzer",
   "repository": "emilioplatzer/appease",
   "type": "module",
-  "main": "dist/index.js",
-  "types": "dist/index.d.ts",
+  "main": "dist/appease.js",
+  "types": "dist/appease.d.ts",
   "bin": {
-    "appease": "dist/cli.js"
+    "appease": "dist/appease-cli.js"
   },
   "exports": {
     ".": {
-      "types": "./dist/index.d.ts",
-      "default": "./dist/index.js"
+      "types": "./dist/appease.d.ts",
+      "default": "./dist/appease.js"
     }
   },
   "files": [
@@ -24,7 +24,7 @@
     "node": ">=22.18"
   },
   "scripts": {
-    "start": "node dist/cli.js",
+    "start": "node dist/appease-cli.js",
     "build": "tsc",
     "test": "tsc -p test && mocha",
     "test-ci": "tsc -p test && c8 mocha",
@@ -47,7 +47,7 @@
     "@types/picomatch": "^4.0.3",
     "c8": "^12.0.0",
     "mocha": "^12.0.3",
-    "qa-control": "^1.0.2",
+    "qa-control": "^1.0.4",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "typescript-eslint": "^8.77.0",
     "@typescript/native": "npm:typescript@^7.1.2",
